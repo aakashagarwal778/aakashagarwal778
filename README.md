@@ -81,6 +81,6 @@ Interests: stochastic calculus, pricing theory, commodity and macro markets, geo
 
 ---
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aakashagarwal&theme=github-compact&hide_border=true)](https://github.com/aakashagarwal)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aakashagarwal778&theme=github-compact&hide_border=true)](https://github.com/aakashagarwal778)
 
 <sub>All models derived from first principles. Derivations shown, not cited.</sub>
