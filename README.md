@@ -2,7 +2,7 @@
 
 Quantitative Finance · Stochastic Processes · Derivatives Pricing · Systematic Research
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/aakashagarwal778)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/aakash11agarwal/)
 
 ---
 
@@ -80,5 +80,7 @@ Interests: stochastic calculus, pricing theory, commodity and macro markets, geo
 **Methods:** Euler-Maruyama · MLE calibration · FFT / Laplace pricing · Finite difference PDEs · Monte Carlo variance reduction · Markov-switching · Jump-diffusion
 
 ---
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aakashagarwal&theme=github-compact&hide_border=true)](https://github.com/aakashagarwal)
 
 <sub>All models derived from first principles. Derivations shown, not cited.</sub>
