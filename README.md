@@ -50,7 +50,7 @@ Interests: stochastic calculus, pricing theory, commodity and macro markets, geo
 
 | Repository | Description |
 |---|---|
-| [Markov-Switching-Decision-Trees](https://github.com/aakashagarwal778/Markov-Switching-Decision-Trees) | Regime-driven dynamic allocation — Markov-switching with decision tree overlays, sensitivity analysis, return attribution |
+| [msm-dt-portfolio](https://github.com/aakashagarwal778/msm-dt-portfolio/tree/main) | Regime-driven dynamic allocation — Markov-switching with decision tree overlays, sensitivity analysis, return attribution |
 | [smabacktester](https://github.com/aakashagarwal778/smabacktester) | SMA crossover strategy backtester with Alpha Vantage integration and performance visualisation |
 
 ### Statistical & ML Methods
